@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Activity 6 — C++ practice by Vedanth Kambali.
+Activity 6 — Vedanth Kambali
 
 ## Table of contents
 - [Arrays](#arrays)
@@ -10,20 +10,20 @@ Activity 6 — C++ practice by Vedanth Kambali.
 - [Progress](PROGRESS.md)
 
 ## Arrays
-- [Two Sum](Arrays/two-sum.md) — [solution](Arrays/two-sum.cpp)
-- [Contains Duplicate](Arrays/contains-duplicate.md) — [solution](Arrays/contains-duplicate.cpp)
+- [Two Sum](Arrays/two-sum.md) — [Code](Arrays/two-sum.cpp) — [Test](Arrays/two-sum-test.cpp)
+- [Contains Duplicate](Arrays/contains-duplicate.md) — [Code](Arrays/contains-duplicate.cpp) — [Test](Arrays/contains-duplicate-test.cpp)
 
 ## Strings
-- [Valid Anagram](Strings/valid-anagram.md) — [solution](Strings/valid-anagram.cpp)
-- [Valid Palindrome](Strings/valid-palindrome.md) — [solution](Strings/valid-palindrome.cpp)
+- [Valid Anagram](Strings/valid-anagram.md) — [Code](Strings/valid-anagram.cpp) — [Test](Strings/valid-anagram-test.cpp)
+- [Valid Palindrome](Strings/valid-palindrome.md) — [Code](Strings/valid-palindrome.cpp) — [Test](Strings/valid-palindrome-test.cpp)
 
 ## LinkedList
-- [Reverse Linked List](LinkedList/reverse-linked-list.md) — [solution](LinkedList/reverse-linked-list.cpp)
-- [Merge Two Sorted Lists](LinkedList/merge-two-sorted-lists.md) — [solution](LinkedList/merge-two-sorted-lists.cpp)
+- [Reverse Linked List](LinkedList/reverse-linked-list.md) — [Code](LinkedList/reverse-linked-list.cpp) — [Test](LinkedList/reverse-linked-list-test.cpp)
+- [Merge Two Sorted Lists](LinkedList/merge-two-sorted-lists.md) — [Code](LinkedList/merge-two-sorted-lists.cpp) — [Test](LinkedList/merge-two-sorted-lists-test.cpp)
 
 ## Stack
-- [Valid Parentheses](Stack/valid-parentheses.md) — [solution](Stack/valid-parentheses.cpp)
-- [Min Stack](Stack/min-stack.md) — [solution](Stack/min-stack.cpp)
+- [Valid Parentheses](Stack/valid-parentheses.md) — [Code](Stack/valid-parentheses.cpp) — [Test](Stack/valid-parentheses-test.cpp)
+- [Min Stack](Stack/min-stack.md) — [Code](Stack/min-stack.cpp) — [Test](Stack/min-stack-test.cpp)
 
 ## Local tests
-Compile each test separately with `g++ -std=c++17 path/to/test.cpp -o test` and run `./test`.
+Compile each test separately: `g++ -std=c++17 Arrays/two-sum-test.cpp -o test` then run `./test` (Windows: `test.exe`).
