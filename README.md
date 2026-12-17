@@ -27,3 +27,14 @@ Activity 6 — Vedanth Kambali
 
 ## Local tests
 Compile each test separately: `g++ -std=c++17 Arrays/two-sum-test.cpp -o test` then run `./test` (Windows: `test.exe`).
+
+## Accepted screenshots
+
+- [two-sum](Screenshot%202026-12-17%20151313.png)
+- [contains-duplicate](Screenshot%202026-12-17%20151452.png)
+- [valid-anagram](Screenshot%202026-12-17%20151843.png)
+- [valid-palindrome](Screenshot%202026-12-17%20152026.png)
+- [reverse-linked-list](Screenshot%202026-12-17%20152126.png)
+- [merge-two-sorted-lists](Screenshot%202026-12-17%20152236.png)
+- [valid-parentheses](Screenshot%202026-12-17%20152336.png)
+- [min-stack](Screenshot%202026-12-17%20152419.png)

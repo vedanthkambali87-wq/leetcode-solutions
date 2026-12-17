@@ -13,6 +13,6 @@ Check each distinct pair; return indices when sum matches.
 Indices must differ.
 
 ## Verification
-LeetCode Accepted: 66/66 cases (user screenshot, Dec 17, 2026). Screenshot upload pending.
+LeetCode Accepted: 66/66 cases (user screenshot, Dec 17, 2026). [Accepted screenshot](../Screenshot%202026-12-17%20151313.png).
 
 [Local test](two-sum-test.cpp)
